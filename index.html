@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABCD - Learn Languages</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">AB<span>CD</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Métodos</a></li>
+                    <li><a href="#">Recursos</a></li>
+                    <li><a href="#">Comunidad</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button id="login-btn">Iniciar Sesión</button>
+                <button id="register-btn">Registrarse</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Formularios de autenticación -->
+    <div id="login-form" class="auth-forms">
+        <div class="auth-form">
+            <button class="close-form">&times;</button>
+            <h2>Iniciar Sesión</h2>
+            <form id="login-form-content">
+                <div class="form-group">
+                    <label for="login-email">Correo Electrónico</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="form-submit">Iniciar Sesión</button>
+            </form>
+            <div class="form-footer">
+                <p>¿No tienes cuenta? <a id="switch-to-register">Regístrate aquí</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="register-form" class="auth-forms">
+        <div class="auth-form">
+            <button class="close-form">&times;</button>
+            <h2>Registrarse</h2>
+            <form id="register-form-content">
+                <div class="form-group">
+                    <label for="register-name">Nombre Completo</label>
+                    <input type="text" id="register-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Correo Electrónico</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Contraseña</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm">Confirmar Contraseña</label>
+                    <input type="password" id="register-confirm" required>
+                </div>
+                <button type="submit" class="form-submit">Registrarse</button>
+            </form>
+            <div class="form-footer">
+                <p>¿Ya tienes cuenta? <a id="switch-to-login">Inicia sesión aquí</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container main-content">
+        <div class="welcome-section">
+            <h1>Aprende Idiomas de Forma Interactiva</h1>
+            <p>Selecciona un idioma en el mapa para comenzar tu viaje de aprendizaje. Nuestra plataforma combina metodologías probadas con tecnología moderna para hacer tu aprendizaje efectivo y divertido.</p>
+        </div>
+
+        <div class="map-container">
+            <h2>Selecciona un Idioma</h2>
+            <div class="world-map">
+                <div class="country japan" data-lang="japanese">
+                    <span>Japón</span>
+                </div>
+                <div class="country korea" data-lang="korean">
+                    <span>Corea</span>
+                </div>
+                <div class="country china" data-lang="chinese">
+                    <span>China</span>
+                </div>
+                <div class="country france" data-lang="french">
+                    <span>Francia</span>
+                </div>
+                <div class="country uk" data-lang="english">
+                    <span>Reino Unido</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenido específico del idioma (inicialmente oculto) -->
+        <div id="language-content" class="language-content">
+            <!-- El contenido se cargará dinámicamente aquí -->
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ABCD - Plataforma de Aprendizaje de Idiomas</p>
+            <p class="creator">
+                Diseñado y desarrollado por 
+                <a href="https://tuportfolio.com" target="_blank" rel="noopener">Evelin Henao</a>
+        </p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/language-map.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
